@@ -1,0 +1,14 @@
+name: Request
+description: An idea or something you miss.
+labels: [request]
+body:
+  - type: textarea
+    id: want
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would you use it for?

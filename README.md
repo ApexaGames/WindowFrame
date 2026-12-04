@@ -28,6 +28,7 @@ Windows live on a **Canvas Panel** in your UI. They are in-viewport widgets, not
 9. [Reference](#reference)
 10. [Limits](#limits)
 11. [The demo project](#the-demo-project)
+12. [Support](#support)
 
 ---
 
@@ -235,3 +236,8 @@ Blueprint demo map, for finding your way around:
 | `Windows/WBP_*` | one Widget Blueprint per window's content |
 | `Rows/WBP_*` | reusable rows (slider, check box, text button, colour swatches, log line, outliner row) |
 | `BP_DemoLayoutSave` | layouts in a SaveGame |
+
+## Support
+
+- Questions: the comments on the [Fab page](https://www.fab.com/listings/652305c5-ed45-4f9f-bbd4-6d7576bbc42c).
+- Bugs and requests: [GitHub Issues](https://github.com/ApexaGames/WindowFrame/issues). Please include the engine version and the steps to reproduce.
