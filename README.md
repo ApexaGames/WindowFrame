@@ -4,6 +4,8 @@ In-game windows for Unreal Engine UMG: a top bar with icon, title and your own b
 from the top bar, resize from every edge and corner, click-to-front, and docking to any edge of the screen. Put any
 UMG widget inside. Works from Blueprint and C++.
 
+**Try it first:** [playable demo for Windows](https://github.com/ApexaGames/WindowFrame/releases/tag/demo-1.0) (no engine needed).
+
 ![WindowFrame windows docked to the edges of the screen](images/windowframe.png)
 
 Windows live on a **Canvas Panel** in your UI. They are in-viewport widgets, not separate OS windows.
