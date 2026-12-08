@@ -19,20 +19,38 @@ Windows live on a **Canvas Panel** in your UI. They are in-viewport widgets, not
 
 ## Contents
 
-1. [Blueprint quick start](#blueprint-quick-start)
-2. [C++ quick start](#c-quick-start)
-3. [The window](#the-window)
-4. [Style](#style)
-5. [Top bar buttons and toggles](#top-bar-buttons-and-toggles)
-6. [Docking](#docking)
-7. [Saving and restoring layouts](#saving-and-restoring-layouts)
-8. [Default host: opening windows from anywhere](#default-host-opening-windows-from-anywhere)
-9. [Reference](#reference)
-10. [Limits](#limits)
-11. [The demo project](#the-demo-project)
-12. [Support](#support)
+1. [Installation](#installation)
+2. [Blueprint quick start](#blueprint-quick-start)
+3. [C++ quick start](#c-quick-start)
+4. [The window](#the-window)
+5. [Style](#style)
+6. [Top bar buttons and toggles](#top-bar-buttons-and-toggles)
+7. [Docking](#docking)
+8. [Saving and restoring layouts](#saving-and-restoring-layouts)
+9. [Default host: opening windows from anywhere](#default-host-opening-windows-from-anywhere)
+10. [Reference](#reference)
+11. [Limits](#limits)
+12. [The demo project](#the-demo-project)
+13. [Support](#support)
 
 ---
+
+## Installation
+
+1. **Get it.** Add WindowFrame to your library on Fab, then in the Epic Games Launcher open **Unreal Engine > Library >
+   Fab Library**, find WindowFrame and click **Install to Engine** (choose your engine version).
+2. **Enable it.** Open your project, go to **Edit > Plugins**, search "WindowFrame", tick **Enabled** and restart the
+   editor.
+3. **Check it.** In the Content Browser, open **Settings** and tick **Show Plugin Content**. The plugin's content is under
+   **WindowFrame Content**: `Widgets/WBP_WindowFrame` (the window skin), `Icons`, `Materials`.
+4. **C++ projects only:** add `"WindowFrame"` to `PublicDependencyModuleNames` (or `PrivateDependencyModuleNames`) in
+   your module's `.Build.cs`, then rebuild. Blueprint-only projects need nothing more.
+
+To install it into one project instead of the engine, copy the `WindowFrame` folder into your project's `Plugins`
+folder (create it if missing). A C++ project then builds the plugin with the project; a Blueprint-only project
+needs the plugin built once, so install to the engine instead.
+
+Then follow the Blueprint or C++ quick start below.
 
 ## Blueprint quick start
 
