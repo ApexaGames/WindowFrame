@@ -46,9 +46,9 @@ Windows live on a **Canvas Panel** in your UI. They are in-viewport widgets, not
 4. **C++ projects only:** add `"WindowFrame"` to `PublicDependencyModuleNames` (or `PrivateDependencyModuleNames`) in
    your module's `.Build.cs`, then rebuild. Blueprint-only projects need nothing more.
 
-To install it into one project instead of the engine, copy the `WindowFrame` folder into your project's `Plugins`
-folder (create it if missing). A C++ project then builds the plugin with the project; a Blueprint-only project
-needs the plugin built once, so install to the engine instead.
+**One project only:** after Install to Engine, copy the plugin folder from `Engine/Plugins/Marketplace` into your
+project's `Plugins` folder (create it if missing). It works in Blueprint and C++ projects. You can then remove the
+engine copy in the launcher.
 
 Then follow the Blueprint or C++ quick start below.
 
